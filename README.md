@@ -256,8 +256,8 @@ All passwords are `Customer@123`. The `profile` column shows the buying behaviou
 ### 1. Clone & install
 
 ```bash
-git clone https://github.com/umangjzx/abi-projj.git
-cd abi-projj
+git clone https://github.com/umangjzx/thuthi-dairy-platform.git
+cd thuthi-dairy-platform
 npm run install:all
 ```
 
